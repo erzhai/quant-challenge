@@ -25,3 +25,4 @@ The `trading` folder contains both a C++ and Python template for trading algorit
 
 ## Questions
 If you have any lingering questions, reach out for support on Discord or email info@quantchallenge.org
+# quant-challenge
